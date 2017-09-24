@@ -1,1 +1,1 @@
-Welcome to the areaload wiki!
+这是AreaLoad的Wiki的首页，然而这个页面什么都没有～
